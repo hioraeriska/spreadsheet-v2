@@ -1,6 +1,8 @@
 import os
 from pathlib import Path
 
+# Writes the 911-character entry text to entry.txt in the output directory.
+
 ENTRY = """Absence list from an attendance grid (Excel 365)
 Paste in H2:
 =TOCOL(IF(B2:F4="A",A2:A4&" - "&B1:F1,NA()),3)
